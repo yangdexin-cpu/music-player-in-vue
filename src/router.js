@@ -5,6 +5,7 @@ import My from './views/My/My.vue'; // 优化了项目结构
 import Search from './views/Search/Search.vue'; // 优化了项目结构
 import LeaderBoard from './views/LeaderBoard/LeaderBoard.vue'; // 优化了项目结构
 import AudioBook from './views/AudioBook/AudioBook.vue'; // 听书页面
+import Artist from './views/Artist/Artist.vue'; // 歌手页面
 import PlayListDetail from './views/PlayListDetail/PlayListDetail.vue';
 import PlayControl from './views/PlayControl/PlayControl.vue';
 import Login from './views/Login/Login.vue';
@@ -46,6 +47,11 @@ const router = new Router({
       path: '/audio-book',
       name: 'AudioBook',
       component: AudioBook,
+    },
+    {
+      path: '/artist',
+      name: 'Artist',
+      component: Artist,
     },
     {
       path: '/play-list-detail',
