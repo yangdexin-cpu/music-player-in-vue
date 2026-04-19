@@ -162,8 +162,6 @@ export default {
 <style scoped lang='less'>
 .side-bar-menu {
   position: relative;
-  height: 100vh;
-  background: #fff;
   .menu-top {
     height: 1.7rem;
     padding-top: 0.4rem;
@@ -204,9 +202,9 @@ export default {
     }
   }
   .menu-body {
+    height: 10rem;
     background: #fff;
     overflow-y: auto;
-    padding-bottom: 0.6rem;
   }
   .menu-list {
     padding: 0.1rem 0;
@@ -241,7 +239,6 @@ export default {
     bottom: 0;
     padding: 0.1rem;
     border-top: 1px solid #e4e4e4;
-    background: #fff;
     .btn-wrap {
       display: flex;
       justify-content: space-around;
@@ -249,11 +246,6 @@ export default {
       .iconfont {
         font-size: 16px;
         font-weight: 300;
-        color: #d44439;
-      }
-      .logout-btn {
-        padding: 0.1rem 0.3rem;
-        border-radius: 0.04rem;
       }
     }
   }
