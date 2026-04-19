@@ -1,0 +1,2 @@
+
+713a53bb90fae31af6808397a161c105d623cb48	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/text-table/download/text-table-0.2.0.tgz","integrity":null,"time":1776564127263,"size":"262","metadata":{"time":1776564127263,"url":"http://registry.npm.taobao.org/text-table/download/text-table-0.2.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/text-table/download/text-table-0.2.0.tgz"},"options":{"compress":true},"status":301}}

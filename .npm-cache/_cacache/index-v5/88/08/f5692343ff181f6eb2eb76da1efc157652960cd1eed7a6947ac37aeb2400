@@ -1,0 +1,2 @@
+
+df0b2a80b045479faa94b2999854688793ce6367	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/domain-browser/download/domain-browser-1.2.0.tgz","integrity":null,"time":1776564127750,"size":"262","metadata":{"time":1776564127750,"url":"http://registry.npm.taobao.org/domain-browser/download/domain-browser-1.2.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/domain-browser/download/domain-browser-1.2.0.tgz"},"options":{"compress":true},"status":301}}

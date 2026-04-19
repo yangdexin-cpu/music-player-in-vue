@@ -1,0 +1,2 @@
+
+fb54fd01eeb558cc6f8572788315a89e0b9e0347	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/run-async/download/run-async-2.3.0.tgz","integrity":null,"time":1776564127308,"size":"262","metadata":{"time":1776564127308,"url":"http://registry.npm.taobao.org/run-async/download/run-async-2.3.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/run-async/download/run-async-2.3.0.tgz"},"options":{"compress":true},"status":301}}

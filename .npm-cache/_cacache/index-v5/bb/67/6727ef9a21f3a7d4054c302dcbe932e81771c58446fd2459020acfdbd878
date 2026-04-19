@@ -1,0 +1,2 @@
+
+517da5ef12abc4a08d1c1faac7c7fc42dfe25cbc	{"key":"make-fetch-happen:request-cache:https://registry.npm.taobao.org/statuses/download/statuses-1.5.0.tgz","integrity":null,"time":1776564127400,"size":"262","metadata":{"time":1776564127400,"url":"https://registry.npm.taobao.org/statuses/download/statuses-1.5.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/statuses/download/statuses-1.5.0.tgz"},"options":{"compress":true},"status":301}}

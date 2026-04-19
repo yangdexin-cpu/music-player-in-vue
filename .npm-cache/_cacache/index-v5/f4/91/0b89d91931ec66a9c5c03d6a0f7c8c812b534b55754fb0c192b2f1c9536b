@@ -1,0 +1,2 @@
+
+8dfd404670cd6b3d777167285753c3a07181023a	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/read-pkg/download/read-pkg-2.0.0.tgz","integrity":null,"time":1776564127948,"size":"262","metadata":{"time":1776564127948,"url":"http://registry.npm.taobao.org/read-pkg/download/read-pkg-2.0.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/read-pkg/download/read-pkg-2.0.0.tgz"},"options":{"compress":true},"status":301}}

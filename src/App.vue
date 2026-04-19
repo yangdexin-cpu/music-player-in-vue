@@ -28,37 +28,37 @@
 </template>
 
 <script>
-import Slideout from "vue-slideout";
-import { mapActions } from "vuex";
-import MyAudio from "./components/MyAudio.vue";
-import Nav from "./components/Nav.vue";
-import SideBarMenu from "./components/SideBarMenu.vue";
+import Slideout from 'vue-slideout';
+import { mapActions } from 'vuex';
+import MyAudio from './components/MyAudio.vue';
+import Nav from './components/Nav.vue';
+import SideBarMenu from './components/SideBarMenu.vue';
 
 export default {
   components: {
     Slideout,
     MyAudio,
     SideBarMenu,
-    Nav
+    Nav,
   },
   computed: {
-    shouldHaveNav(){
-      return ['/home', '/my'].indexOf(this.$route.path) !== -1
-    }
+    shouldHaveNav() {
+      return ['/home', '/my'].indexOf(this.$route.path) !== -1;
+    },
   },
   methods: {
-    ...mapActions(["getThenSetLoginStatus"]),
+    ...mapActions(['getThenSetLoginStatus']),
     open() {
-      this.$refs.panel.addEventListener("click", this.closeSlideout, true);
+      this.$refs.panel.addEventListener('click', this.closeSlideout, true);
     },
     close() {
-      this.$refs.panel.removeEventListener("click", this.closeSlideout, true);
+      this.$refs.panel.removeEventListener('click', this.closeSlideout, true);
     },
     closeSlideout(e) {
       // e.stopPropagation();
       e.preventDefault(); // 阻止事件传播，以免触发主页元素的点击事件。   这里很神奇，stopPropagation不起作用，反而preventDefault起到了阻止传播的作用
       this.$refs.slideout.slideout.close();
-    }
+    },
   },
   created() {
     // 如果后台登录接口不稳定，可以用这种临时的解决方案：退出应用后，删除localStorage里的uid
@@ -67,7 +67,7 @@ export default {
   },
   mounted() {
     this.$refs.slideout.slideout.disableTouch(); // 禁止通过左滑打开侧边栏
-  }
+  },
 };
 </script>
 

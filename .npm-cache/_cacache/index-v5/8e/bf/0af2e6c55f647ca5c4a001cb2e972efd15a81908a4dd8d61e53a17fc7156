@@ -1,0 +1,2 @@
+
+f4157ad3fa0dc8003089879e7ca2dadc146e1a34	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/bcrypt-pbkdf/download/bcrypt-pbkdf-1.0.2.tgz","integrity":null,"time":1776564127867,"size":"262","metadata":{"time":1776564127867,"url":"http://registry.npm.taobao.org/bcrypt-pbkdf/download/bcrypt-pbkdf-1.0.2.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/bcrypt-pbkdf/download/bcrypt-pbkdf-1.0.2.tgz"},"options":{"compress":true},"status":301}}

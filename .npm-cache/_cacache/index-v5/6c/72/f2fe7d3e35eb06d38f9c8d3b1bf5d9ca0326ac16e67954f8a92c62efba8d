@@ -1,0 +1,2 @@
+
+dce8c69a12095888074f6932f4300ed47adbf57d	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/source-map/download/source-map-0.6.1.tgz","integrity":null,"time":1776564127986,"size":"262","metadata":{"time":1776564127986,"url":"http://registry.npm.taobao.org/source-map/download/source-map-0.6.1.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/source-map/download/source-map-0.6.1.tgz"},"options":{"compress":true},"status":301}}

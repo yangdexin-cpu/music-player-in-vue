@@ -1,0 +1,2 @@
+
+ff648b7a60d32fc897b5d0b62a24b09a2cd38463	{"key":"make-fetch-happen:request-cache:https://registry.npm.taobao.org/worker-farm/download/worker-farm-1.7.0.tgz","integrity":null,"time":1776564127260,"size":"262","metadata":{"time":1776564127260,"url":"https://registry.npm.taobao.org/worker-farm/download/worker-farm-1.7.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/worker-farm/download/worker-farm-1.7.0.tgz"},"options":{"compress":true},"status":301}}

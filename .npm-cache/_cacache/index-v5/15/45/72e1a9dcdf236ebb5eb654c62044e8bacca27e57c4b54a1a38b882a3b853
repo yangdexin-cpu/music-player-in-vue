@@ -1,0 +1,2 @@
+
+568a640e907ebd1f8726623f187c31f93bc8aa6b	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/external-editor/download/external-editor-3.0.3.tgz","integrity":null,"time":1776564128132,"size":"262","metadata":{"time":1776564128132,"url":"http://registry.npm.taobao.org/external-editor/download/external-editor-3.0.3.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/external-editor/download/external-editor-3.0.3.tgz"},"options":{"compress":true},"status":301}}

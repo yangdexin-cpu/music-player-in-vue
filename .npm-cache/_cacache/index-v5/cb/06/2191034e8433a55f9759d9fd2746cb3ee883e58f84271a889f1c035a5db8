@@ -1,0 +1,2 @@
+
+590f226544c4fcfac7619701f92d666c57a05a16	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/sprintf-js/download/sprintf-js-1.0.3.tgz","integrity":null,"time":1776564127279,"size":"262","metadata":{"time":1776564127279,"url":"http://registry.npm.taobao.org/sprintf-js/download/sprintf-js-1.0.3.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/sprintf-js/download/sprintf-js-1.0.3.tgz"},"options":{"compress":true},"status":301}}

@@ -1,0 +1,2 @@
+
+a7a0713b7576f34da232d61b8b1fc013ba2dd9e3	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/contains-path/download/contains-path-0.1.0.tgz","integrity":null,"time":1776564127778,"size":"262","metadata":{"time":1776564127778,"url":"http://registry.npm.taobao.org/contains-path/download/contains-path-0.1.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/contains-path/download/contains-path-0.1.0.tgz"},"options":{"compress":true},"status":301}}

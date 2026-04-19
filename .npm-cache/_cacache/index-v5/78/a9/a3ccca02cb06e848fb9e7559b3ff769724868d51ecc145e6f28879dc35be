@@ -1,0 +1,2 @@
+
+5e264bf1d6814f41064ed91eaa901bf8b8056f4b	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/mimic-fn/download/mimic-fn-1.2.0.tgz","integrity":null,"time":1776564127419,"size":"262","metadata":{"time":1776564127419,"url":"http://registry.npm.taobao.org/mimic-fn/download/mimic-fn-1.2.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/mimic-fn/download/mimic-fn-1.2.0.tgz"},"options":{"compress":true},"status":301}}

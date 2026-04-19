@@ -1,0 +1,2 @@
+
+bc0ea4e9d31ecdeeee64167dc0c30f4a19508f40	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/resolve/download/resolve-1.10.0.tgz","integrity":null,"time":1776564127319,"size":"262","metadata":{"time":1776564127319,"url":"http://registry.npm.taobao.org/resolve/download/resolve-1.10.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/resolve/download/resolve-1.10.0.tgz"},"options":{"compress":true},"status":301}}

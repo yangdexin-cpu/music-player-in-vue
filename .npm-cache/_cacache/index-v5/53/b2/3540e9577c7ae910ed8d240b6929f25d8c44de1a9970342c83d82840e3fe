@@ -1,0 +1,2 @@
+
+8be5d5cd194fd085e59b0819afce4776054d1008	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/des.js/download/des.js-1.0.0.tgz","integrity":null,"time":1776564127751,"size":"262","metadata":{"time":1776564127751,"url":"http://registry.npm.taobao.org/des.js/download/des.js-1.0.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/des.js/download/des.js-1.0.0.tgz"},"options":{"compress":true},"status":301}}

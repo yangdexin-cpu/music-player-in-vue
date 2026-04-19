@@ -1,0 +1,2 @@
+
+0564b6fe87312825f6bec2126289bbfffab3ac72	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/minimatch/download/minimatch-3.0.4.tgz","integrity":null,"time":1776564127401,"size":"262","metadata":{"time":1776564127401,"url":"http://registry.npm.taobao.org/minimatch/download/minimatch-3.0.4.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/minimatch/download/minimatch-3.0.4.tgz"},"options":{"compress":true},"status":301}}

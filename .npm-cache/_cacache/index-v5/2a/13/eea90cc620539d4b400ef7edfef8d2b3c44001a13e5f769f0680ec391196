@@ -1,0 +1,2 @@
+
+f8f66058198975e3150438722e3f6607abffd3d9	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/create-hash/download/create-hash-1.2.0.tgz","integrity":null,"time":1776564127778,"size":"262","metadata":{"time":1776564127778,"url":"http://registry.npm.taobao.org/create-hash/download/create-hash-1.2.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/create-hash/download/create-hash-1.2.0.tgz"},"options":{"compress":true},"status":301}}

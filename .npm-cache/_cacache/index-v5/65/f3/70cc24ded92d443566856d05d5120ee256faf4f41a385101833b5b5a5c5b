@@ -1,0 +1,2 @@
+
+ca5b1cb9377211347d2f9ab2632ec432b292807d	{"key":"make-fetch-happen:request-cache:https://registry.npm.taobao.org/open/download/open-6.3.0.tgz","integrity":null,"time":1776564127886,"size":"262","metadata":{"time":1776564127886,"url":"https://registry.npm.taobao.org/open/download/open-6.3.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/open/download/open-6.3.0.tgz"},"options":{"compress":true},"status":301}}

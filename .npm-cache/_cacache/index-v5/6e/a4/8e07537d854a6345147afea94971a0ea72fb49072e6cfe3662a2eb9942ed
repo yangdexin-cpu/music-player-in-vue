@@ -1,0 +1,2 @@
+
+4b0c81a803edc7cd50d4d76f71aae429a947d8dc	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/cross-spawn/download/cross-spawn-6.0.5.tgz","integrity":null,"time":1776564127777,"size":"262","metadata":{"time":1776564127777,"url":"http://registry.npm.taobao.org/cross-spawn/download/cross-spawn-6.0.5.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/cross-spawn/download/cross-spawn-6.0.5.tgz"},"options":{"compress":true},"status":301}}

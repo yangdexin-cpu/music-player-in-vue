@@ -1,0 +1,2 @@
+
+e81afbef00a860774841f3d929b35ea081c673ea	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/buffer-xor/download/buffer-xor-1.0.3.tgz","integrity":null,"time":1776564127823,"size":"262","metadata":{"time":1776564127823,"url":"http://registry.npm.taobao.org/buffer-xor/download/buffer-xor-1.0.3.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/buffer-xor/download/buffer-xor-1.0.3.tgz"},"options":{"compress":true},"status":301}}

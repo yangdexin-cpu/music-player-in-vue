@@ -1,0 +1,2 @@
+
+0e1f5ceac5d5c40080f2a478870ee1e2c584e3bb	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/getpass/download/getpass-0.1.7.tgz","integrity":null,"time":1776564127525,"size":"262","metadata":{"time":1776564127525,"url":"http://registry.npm.taobao.org/getpass/download/getpass-0.1.7.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/getpass/download/getpass-0.1.7.tgz"},"options":{"compress":true},"status":301}}

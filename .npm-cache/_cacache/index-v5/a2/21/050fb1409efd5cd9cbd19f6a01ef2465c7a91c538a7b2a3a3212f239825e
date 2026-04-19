@@ -1,0 +1,2 @@
+
+20c38529f15cb2e3288f02deae327536570420c6	{"key":"make-fetch-happen:request-cache:https://registry.npm.taobao.org/micromatch/download/micromatch-3.1.10.tgz","integrity":null,"time":1776564127974,"size":"262","metadata":{"time":1776564127974,"url":"https://registry.npm.taobao.org/micromatch/download/micromatch-3.1.10.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/micromatch/download/micromatch-3.1.10.tgz"},"options":{"compress":true},"status":301}}

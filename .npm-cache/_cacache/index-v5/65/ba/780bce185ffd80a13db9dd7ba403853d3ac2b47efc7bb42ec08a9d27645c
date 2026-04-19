@@ -1,0 +1,2 @@
+
+d099280e048394e2d1d74335a47554c8befeaeda	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/jsesc/download/jsesc-2.5.2.tgz","integrity":null,"time":1776564127447,"size":"262","metadata":{"time":1776564127447,"url":"http://registry.npm.taobao.org/jsesc/download/jsesc-2.5.2.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/jsesc/download/jsesc-2.5.2.tgz"},"options":{"compress":true},"status":301}}

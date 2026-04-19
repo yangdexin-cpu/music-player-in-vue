@@ -1,0 +1,2 @@
+
+72ea167e7353ccf477c45d27a5bc5cdb784bd58c	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/string_decoder/download/string_decoder-1.1.1.tgz","integrity":null,"time":1776564127268,"size":"262","metadata":{"time":1776564127268,"url":"http://registry.npm.taobao.org/string_decoder/download/string_decoder-1.1.1.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/string_decoder/download/string_decoder-1.1.1.tgz"},"options":{"compress":true},"status":301}}

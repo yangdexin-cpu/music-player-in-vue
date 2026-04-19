@@ -1,0 +1,2 @@
+
+27a348c59589ac2c687ed9754f5a23164b96f6f1	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/evp_bytestokey/download/evp_bytestokey-1.0.3.tgz","integrity":null,"time":1776564127682,"size":"262","metadata":{"time":1776564127682,"url":"http://registry.npm.taobao.org/evp_bytestokey/download/evp_bytestokey-1.0.3.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/evp_bytestokey/download/evp_bytestokey-1.0.3.tgz"},"options":{"compress":true},"status":301}}

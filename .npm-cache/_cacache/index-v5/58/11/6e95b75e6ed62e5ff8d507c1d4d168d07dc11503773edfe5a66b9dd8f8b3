@@ -1,0 +1,2 @@
+
+d0de6153a3c3bbc3d4bef9b10628a4c57af73003	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/interpret/download/interpret-1.2.0.tgz","integrity":null,"time":1776564127477,"size":"262","metadata":{"time":1776564127477,"url":"http://registry.npm.taobao.org/interpret/download/interpret-1.2.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/interpret/download/interpret-1.2.0.tgz"},"options":{"compress":true},"status":301}}

@@ -1,0 +1,2 @@
+
+de306296fb2e7ce32f293d9813ba2e63d625c260	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/mime-types/download/mime-types-2.1.22.tgz","integrity":null,"time":1776564127416,"size":"262","metadata":{"time":1776564127416,"url":"http://registry.npm.taobao.org/mime-types/download/mime-types-2.1.22.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/mime-types/download/mime-types-2.1.22.tgz"},"options":{"compress":true},"status":301}}

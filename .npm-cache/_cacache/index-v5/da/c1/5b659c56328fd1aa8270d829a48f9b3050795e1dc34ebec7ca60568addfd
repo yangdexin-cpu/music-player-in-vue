@@ -1,0 +1,2 @@
+
+889c2fe1c3fb290db56847f530233341ab44c981	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/flat-cache/download/flat-cache-2.0.1.tgz","integrity":null,"time":1776564128132,"size":"262","metadata":{"time":1776564128132,"url":"http://registry.npm.taobao.org/flat-cache/download/flat-cache-2.0.1.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/flat-cache/download/flat-cache-2.0.1.tgz"},"options":{"compress":true},"status":301}}

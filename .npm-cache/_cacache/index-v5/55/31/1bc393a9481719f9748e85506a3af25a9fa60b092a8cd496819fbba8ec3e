@@ -1,0 +1,2 @@
+
+cbabf25ae7b6d7df24cec29748d07c9fed7aded2	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/parse-json/download/parse-json-2.2.0.tgz","integrity":null,"time":1776564127980,"size":"262","metadata":{"time":1776564127980,"url":"http://registry.npm.taobao.org/parse-json/download/parse-json-2.2.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/parse-json/download/parse-json-2.2.0.tgz"},"options":{"compress":true},"status":301}}

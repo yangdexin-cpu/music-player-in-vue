@@ -1,0 +1,2 @@
+
+89a93c1d150790e87b1a7ec52307ac7947cfdcba	{"key":"make-fetch-happen:request-cache:https://registry.npm.taobao.org/http-proxy/download/http-proxy-1.17.0.tgz","integrity":null,"time":1776564128445,"size":"262","metadata":{"time":1776564128445,"url":"https://registry.npm.taobao.org/http-proxy/download/http-proxy-1.17.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:05 GMT","location":"https://registry.npmmirror.com/http-proxy/download/http-proxy-1.17.0.tgz"},"options":{"compress":true},"status":301}}

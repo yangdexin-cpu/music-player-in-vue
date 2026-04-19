@@ -1,0 +1,2 @@
+
+b0cce1b45d8c9abc1bbe959b2375dede344158d3	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/astral-regex/download/astral-regex-1.0.0.tgz","integrity":null,"time":1776564127871,"size":"262","metadata":{"time":1776564127871,"url":"http://registry.npm.taobao.org/astral-regex/download/astral-regex-1.0.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/astral-regex/download/astral-regex-1.0.0.tgz"},"options":{"compress":true},"status":301}}

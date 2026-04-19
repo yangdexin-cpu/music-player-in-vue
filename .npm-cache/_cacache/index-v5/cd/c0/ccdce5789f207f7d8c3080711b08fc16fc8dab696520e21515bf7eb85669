@@ -1,0 +1,2 @@
+
+ef520898664a7a19161f496408458c40da0141db	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/is-symbol/download/is-symbol-1.0.2.tgz","integrity":null,"time":1776564127464,"size":"262","metadata":{"time":1776564127464,"url":"http://registry.npm.taobao.org/is-symbol/download/is-symbol-1.0.2.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/is-symbol/download/is-symbol-1.0.2.tgz"},"options":{"compress":true},"status":301}}

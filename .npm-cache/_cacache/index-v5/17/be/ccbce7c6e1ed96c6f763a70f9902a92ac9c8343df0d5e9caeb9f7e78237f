@@ -1,0 +1,2 @@
+
+0f8e38fbde77e7afc92dfb0e42b461a4e7f9c31f	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/wrappy/download/wrappy-1.0.2.tgz","integrity":null,"time":1776564127217,"size":"262","metadata":{"time":1776564127217,"url":"http://registry.npm.taobao.org/wrappy/download/wrappy-1.0.2.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/wrappy/download/wrappy-1.0.2.tgz"},"options":{"compress":true},"status":301}}

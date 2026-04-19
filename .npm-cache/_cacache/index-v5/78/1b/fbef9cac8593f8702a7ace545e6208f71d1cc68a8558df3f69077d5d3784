@@ -1,0 +1,2 @@
+
+0b3d29bfc122d4c684953d3210f4b81edda2810d	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/hash.js/download/hash.js-1.1.7.tgz","integrity":null,"time":1776564127504,"size":"262","metadata":{"time":1776564127504,"url":"http://registry.npm.taobao.org/hash.js/download/hash.js-1.1.7.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/hash.js/download/hash.js-1.1.7.tgz"},"options":{"compress":true},"status":301}}

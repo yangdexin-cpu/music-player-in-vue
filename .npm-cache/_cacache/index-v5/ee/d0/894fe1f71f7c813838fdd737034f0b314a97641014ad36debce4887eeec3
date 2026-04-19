@@ -1,0 +1,2 @@
+
+c5ea9df72d367ffc2351cca6d917f856390740e1	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/pbkdf2/download/pbkdf2-3.0.17.tgz","integrity":null,"time":1776564127355,"size":"262","metadata":{"time":1776564127355,"url":"http://registry.npm.taobao.org/pbkdf2/download/pbkdf2-3.0.17.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/pbkdf2/download/pbkdf2-3.0.17.tgz"},"options":{"compress":true},"status":301}}

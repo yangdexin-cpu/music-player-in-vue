@@ -1,0 +1,2 @@
+
+7fd7a02ebcd7d3d926d255a1478f4e91321fa836	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/performance-now/download/performance-now-2.1.0.tgz","integrity":null,"time":1776564127355,"size":"262","metadata":{"time":1776564127355,"url":"http://registry.npm.taobao.org/performance-now/download/performance-now-2.1.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/performance-now/download/performance-now-2.1.0.tgz"},"options":{"compress":true},"status":301}}

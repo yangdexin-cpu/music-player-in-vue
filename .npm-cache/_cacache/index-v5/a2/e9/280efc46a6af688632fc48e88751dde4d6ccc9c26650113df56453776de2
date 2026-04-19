@@ -1,0 +1,2 @@
+
+f0002b09c680a16e1a2b93592b7351b82bda2bf1	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/he/download/he-1.2.0.tgz","integrity":null,"time":1776564127506,"size":"262","metadata":{"time":1776564127506,"url":"http://registry.npm.taobao.org/he/download/he-1.2.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/he/download/he-1.2.0.tgz"},"options":{"compress":true},"status":301}}

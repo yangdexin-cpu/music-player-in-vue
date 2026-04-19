@@ -1,0 +1,2 @@
+
+17f15f5e8ed650cd73fbd4be92c3366e5e11392f	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/shebang-regex/download/shebang-regex-1.0.0.tgz","integrity":null,"time":1776564127296,"size":"262","metadata":{"time":1776564127296,"url":"http://registry.npm.taobao.org/shebang-regex/download/shebang-regex-1.0.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/shebang-regex/download/shebang-regex-1.0.0.tgz"},"options":{"compress":true},"status":301}}

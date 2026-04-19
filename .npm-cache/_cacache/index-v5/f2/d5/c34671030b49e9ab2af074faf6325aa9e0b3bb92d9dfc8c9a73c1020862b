@@ -1,0 +1,2 @@
+
+0ca56ba8fe099a0c03c870baf3085ea16b122146	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/cli-width/download/cli-width-2.2.0.tgz","integrity":null,"time":1776564127808,"size":"262","metadata":{"time":1776564127808,"url":"http://registry.npm.taobao.org/cli-width/download/cli-width-2.2.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/cli-width/download/cli-width-2.2.0.tgz"},"options":{"compress":true},"status":301}}

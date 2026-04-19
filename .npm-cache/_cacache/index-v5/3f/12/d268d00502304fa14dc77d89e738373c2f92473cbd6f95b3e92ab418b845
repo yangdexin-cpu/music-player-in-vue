@@ -1,0 +1,2 @@
+
+f66f0894e637d39eb1bc9fab93bbd24c4d92dc7b	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/delayed-stream/download/delayed-stream-1.0.0.tgz","integrity":null,"time":1776564127753,"size":"262","metadata":{"time":1776564127753,"url":"http://registry.npm.taobao.org/delayed-stream/download/delayed-stream-1.0.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/delayed-stream/download/delayed-stream-1.0.0.tgz"},"options":{"compress":true},"status":301}}

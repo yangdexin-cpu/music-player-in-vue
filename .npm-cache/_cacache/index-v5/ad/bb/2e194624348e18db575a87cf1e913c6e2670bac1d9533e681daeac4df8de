@@ -1,0 +1,2 @@
+
+11a822389364bb9258dd383dc895db5d1e63caa0	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/errno/download/errno-0.1.7.tgz","integrity":null,"time":1776564127742,"size":"262","metadata":{"time":1776564127742,"url":"http://registry.npm.taobao.org/errno/download/errno-0.1.7.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/errno/download/errno-0.1.7.tgz"},"options":{"compress":true},"status":301}}
