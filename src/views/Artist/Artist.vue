@@ -115,11 +115,21 @@ export default {
             description: '华语流行音乐天王，创作型歌手、音乐人、演员、导演',
             avatar: 'https://img.zcool.cn/community/01c87a5d1c2f3aa801211f51b7e53e.png',
             songs: [
-              { name: '晴天', singers: '周杰伦', id: 186016, coverImgUrl: 'https://img.zcool.cn/community/01a07a5d1c2f3aa8012055198a5218.png' },
-              { name: '七里香', singers: '周杰伦', id: 186001, coverImgUrl: 'https://img.zcool.cn/community/01a07a5d1c2f3aa8012055198a5218.png' },
-              { name: '稻香', singers: '周杰伦', id: 185809, coverImgUrl: 'https://img.zcool.cn/community/01a07a5d1c2f3aa8012055198a5218.png' },
-              { name: '青花瓷', singers: '周杰伦', id: 186000, coverImgUrl: 'https://img.zcool.cn/community/01a07a5d1c2f3aa8012055198a5218.png' },
-              { name: '告白气球', singers: '周杰伦', id: 41500004, coverImgUrl: 'https://img.zcool.cn/community/01a07a5d1c2f3aa8012055198a5218.png' },
+              {
+                name: '晴天', singers: '周杰伦', id: 186016, coverImgUrl: 'https://img.zcool.cn/community/01a07a5d1c2f3aa8012055198a5218.png',
+              },
+              {
+                name: '七里香', singers: '周杰伦', id: 186001, coverImgUrl: 'https://img.zcool.cn/community/01a07a5d1c2f3aa8012055198a5218.png',
+              },
+              {
+                name: '稻香', singers: '周杰伦', id: 185809, coverImgUrl: 'https://img.zcool.cn/community/01a07a5d1c2f3aa8012055198a5218.png',
+              },
+              {
+                name: '青花瓷', singers: '周杰伦', id: 186000, coverImgUrl: 'https://img.zcool.cn/community/01a07a5d1c2f3aa8012055198a5218.png',
+              },
+              {
+                name: '告白气球', singers: '周杰伦', id: 41500004, coverImgUrl: 'https://img.zcool.cn/community/01a07a5d1c2f3aa8012055198a5218.png',
+              },
             ],
           },
           {
@@ -127,11 +137,21 @@ export default {
             description: '新加坡华语流行歌手、词曲创作者、音乐制作人',
             avatar: 'https://img.zcool.cn/community/01d07a5d1c2f3aa80120664b3873a7.png',
             songs: [
-              { name: '江南', singers: '林俊杰', id: 108385, coverImgUrl: 'https://img.zcool.cn/community/01c07a5d1c2f3aa801211f51f4c525.png' },
-              { name: '曹操', singers: '林俊杰', id: 108388, coverImgUrl: 'https://img.zcool.cn/community/01c07a5d1c2f3aa801211f51f4c525.png' },
-              { name: '修炼爱情', singers: '林俊杰', id: 25638484, coverImgUrl: 'https://img.zcool.cn/community/01c07a5d1c2f3aa801211f51f4c525.png' },
-              { name: '可惜没如果', singers: '林俊杰', id: 30431356, coverImgUrl: 'https://img.zcool.cn/community/01c07a5d1c2f3aa801211f51f4c525.png' },
-              { name: '小酒窝', singers: '林俊杰/蔡卓妍', id: 108390, coverImgUrl: 'https://img.zcool.cn/community/01c07a5d1c2f3aa801211f51f4c525.png' },
+              {
+                name: '江南', singers: '林俊杰', id: 108385, coverImgUrl: 'https://img.zcool.cn/community/01c07a5d1c2f3aa801211f51f4c525.png',
+              },
+              {
+                name: '曹操', singers: '林俊杰', id: 108388, coverImgUrl: 'https://img.zcool.cn/community/01c07a5d1c2f3aa801211f51f4c525.png',
+              },
+              {
+                name: '修炼爱情', singers: '林俊杰', id: 25638484, coverImgUrl: 'https://img.zcool.cn/community/01c07a5d1c2f3aa801211f51f4c525.png',
+              },
+              {
+                name: '可惜没如果', singers: '林俊杰', id: 30431356, coverImgUrl: 'https://img.zcool.cn/community/01c07a5d1c2f3aa801211f51f4c525.png',
+              },
+              {
+                name: '小酒窝', singers: '林俊杰/蔡卓妍', id: 108390, coverImgUrl: 'https://img.zcool.cn/community/01c07a5d1c2f3aa801211f51f4c525.png',
+              },
             ],
           },
           {
@@ -139,11 +159,21 @@ export default {
             description: '香港著名歌手，被誉为"歌神"接班人',
             avatar: 'https://img.zcool.cn/community/01e07a5d1c2f3aa8012055197a5225.png',
             songs: [
-              { name: '十年', singers: '陈奕迅', id: 65538, coverImgUrl: 'https://img.zcool.cn/community/01b07a5d1c2f3aa801211f518f7224.png' },
-              { name: '富士山下', singers: '陈奕迅', id: 65533, coverImgUrl: 'https://img.zcool.cn/community/01b07a5d1c2f3aa801211f518f7224.png' },
-              { name: 'K歌之王', singers: '陈奕迅', id: 65528, coverImgUrl: 'https://img.zcool.cn/community/01b07a5d1c2f3aa801211f518f7224.png' },
-              { name: '浮夸', singers: '陈奕迅', id: 65534, coverImgUrl: 'https://img.zcool.cn/community/01b07a5d1c2f3aa801211f518f7224.png' },
-              { name: '红玫瑰', singers: '陈奕迅', id: 65529, coverImgUrl: 'https://img.zcool.cn/community/01b07a5d1c2f3aa801211f518f7224.png' },
+              {
+                name: '十年', singers: '陈奕迅', id: 65538, coverImgUrl: 'https://img.zcool.cn/community/01b07a5d1c2f3aa801211f518f7224.png',
+              },
+              {
+                name: '富士山下', singers: '陈奕迅', id: 65533, coverImgUrl: 'https://img.zcool.cn/community/01b07a5d1c2f3aa801211f518f7224.png',
+              },
+              {
+                name: 'K歌之王', singers: '陈奕迅', id: 65528, coverImgUrl: 'https://img.zcool.cn/community/01b07a5d1c2f3aa801211f518f7224.png',
+              },
+              {
+                name: '浮夸', singers: '陈奕迅', id: 65534, coverImgUrl: 'https://img.zcool.cn/community/01b07a5d1c2f3aa801211f518f7224.png',
+              },
+              {
+                name: '红玫瑰', singers: '陈奕迅', id: 65529, coverImgUrl: 'https://img.zcool.cn/community/01b07a5d1c2f3aa801211f518f7224.png',
+              },
             ],
           },
         ],
@@ -153,11 +183,21 @@ export default {
             description: '日本创作歌手、音乐人、插画师',
             avatar: 'https://img.zcool.cn/community/01f07a5d1c2f3aa801205519880142.png',
             songs: [
-              { name: 'Lemon', singers: '米津玄师', id: 536596245, coverImgUrl: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png' },
-              { name: 'Loser', singers: '米津玄师', id: 424725040, coverImgUrl: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png' },
-              { name: '打上花火', singers: '米津玄师/DAOKO', id: 493058981, coverImgUrl: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png' },
-              { name: '马与鹿', singers: '米津玄师', id: 461307165, coverImgUrl: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png' },
-              { name: 'Flamingo', singers: '米津玄师', id: 1330348064, coverImgUrl: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png' },
+              {
+                name: 'Lemon', singers: '米津玄师', id: 536596245, coverImgUrl: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png',
+              },
+              {
+                name: 'Loser', singers: '米津玄师', id: 424725040, coverImgUrl: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png',
+              },
+              {
+                name: '打上花火', singers: '米津玄师/DAOKO', id: 493058981, coverImgUrl: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png',
+              },
+              {
+                name: '马与鹿', singers: '米津玄师', id: 461307165, coverImgUrl: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png',
+              },
+              {
+                name: 'Flamingo', singers: '米津玄师', id: 1330348064, coverImgUrl: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png',
+              },
             ],
           },
           {
@@ -165,11 +205,21 @@ export default {
             description: '日本知名创作歌手、音乐制作人',
             avatar: 'https://img.zcool.cn/community/01007a5d1c2f3aa801211f51a9c515.png',
             songs: [
-              { name: 'First Love', singers: '宇多田光', id: 602454, coverImgUrl: 'https://img.zcool.cn/community/01107a5d1c2f3aa801205519737531.png' },
-              { name: 'Automatic', singers: '宇多田光', id: 602455, coverImgUrl: 'https://img.zcool.cn/community/01107a5d1c2f3aa801205519737531.png' },
-              { name: 'Beautiful World', singers: '宇多田光', id: 22865412, coverImgUrl: 'https://img.zcool.cn/community/01107a5d1c2f3aa801205519737531.png' },
-              { name: '光', singers: '宇多田光', id: 602456, coverImgUrl: 'https://img.zcool.cn/community/01107a5d1c2f3aa801205519737531.png' },
-              { name: 'Prisoner Of Love', singers: '宇多田光', id: 602457, coverImgUrl: 'https://img.zcool.cn/community/01107a5d1c2f3aa801205519737531.png' },
+              {
+                name: 'First Love', singers: '宇多田光', id: 602454, coverImgUrl: 'https://img.zcool.cn/community/01107a5d1c2f3aa801205519737531.png',
+              },
+              {
+                name: 'Automatic', singers: '宇多田光', id: 602455, coverImgUrl: 'https://img.zcool.cn/community/01107a5d1c2f3aa801205519737531.png',
+              },
+              {
+                name: 'Beautiful World', singers: '宇多田光', id: 22865412, coverImgUrl: 'https://img.zcool.cn/community/01107a5d1c2f3aa801205519737531.png',
+              },
+              {
+                name: '光', singers: '宇多田光', id: 602456, coverImgUrl: 'https://img.zcool.cn/community/01107a5d1c2f3aa801205519737531.png',
+              },
+              {
+                name: 'Prisoner Of Love', singers: '宇多田光', id: 602457, coverImgUrl: 'https://img.zcool.cn/community/01107a5d1c2f3aa801205519737531.png',
+              },
             ],
           },
         ],
@@ -179,11 +229,21 @@ export default {
             description: '美国创作型女歌手、音乐制作人、演员',
             avatar: 'https://img.zcool.cn/community/01507a5d1c2f3aa8012055199054d8.png',
             songs: [
-              { name: 'Love Story', singers: 'Taylor Swift', id: 4121568, coverImgUrl: 'https://img.zcool.cn/community/01507a5d1c2f3aa8012055199054d8.png' },
-              { name: 'Shake It Off', singers: 'Taylor Swift', id: 29725755, coverImgUrl: 'https://img.zcool.cn/community/01507a5d1c2f3aa8012055199054d8.png' },
-              { name: 'Blank Space', singers: 'Taylor Swift', id: 30431352, coverImgUrl: 'https://img.zcool.cn/community/01507a5d1c2f3aa8012055199054d8.png' },
-              { name: 'Cardigan', singers: 'Taylor Swift', id: 1461707965, coverImgUrl: 'https://img.zcool.cn/community/01507a5d1c2f3aa8012055199054d8.png' },
-              { name: 'Willow', singers: 'Taylor Swift', id: 1497040151, coverImgUrl: 'https://img.zcool.cn/community/01507a5d1c2f3aa8012055199054d8.png' },
+              {
+                name: 'Love Story', singers: 'Taylor Swift', id: 4121568, coverImgUrl: 'https://img.zcool.cn/community/01507a5d1c2f3aa8012055199054d8.png',
+              },
+              {
+                name: 'Shake It Off', singers: 'Taylor Swift', id: 29725755, coverImgUrl: 'https://img.zcool.cn/community/01507a5d1c2f3aa8012055199054d8.png',
+              },
+              {
+                name: 'Blank Space', singers: 'Taylor Swift', id: 30431352, coverImgUrl: 'https://img.zcool.cn/community/01507a5d1c2f3aa8012055199054d8.png',
+              },
+              {
+                name: 'Cardigan', singers: 'Taylor Swift', id: 1461707965, coverImgUrl: 'https://img.zcool.cn/community/01507a5d1c2f3aa8012055199054d8.png',
+              },
+              {
+                name: 'Willow', singers: 'Taylor Swift', id: 1497040151, coverImgUrl: 'https://img.zcool.cn/community/01507a5d1c2f3aa8012055199054d8.png',
+              },
             ],
           },
           {
@@ -191,11 +251,21 @@ export default {
             description: '英国创作型男歌手、吉他手',
             avatar: 'https://img.zcool.cn/community/01307a5d1c2f3aa801211f51b7e52c.png',
             songs: [
-              { name: 'Shape of You', singers: 'Ed Sheeran', id: 460649735, coverImgUrl: 'https://img.zcool.cn/community/01307a5d1c2f3aa801211f51b7e52c.png' },
-              { name: 'Perfect', singers: 'Ed Sheeran', id: 505086408, coverImgUrl: 'https://img.zcool.cn/community/01307a5d1c2f3aa801211f51b7e52c.png' },
-              { name: 'Thinking Out Loud', singers: 'Ed Sheeran', id: 30431353, coverImgUrl: 'https://img.zcool.cn/community/01307a5d1c2f3aa801211f51b7e52c.png' },
-              { name: 'Photograph', singers: 'Ed Sheeran', id: 30431354, coverImgUrl: 'https://img.zcool.cn/community/01307a5d1c2f3aa801211f51b7e52c.png' },
-              { name: 'Bad Habits', singers: 'Ed Sheeran', id: 1862195263, coverImgUrl: 'https://img.zcool.cn/community/01307a5d1c2f3aa801211f51b7e52c.png' },
+              {
+                name: 'Shape of You', singers: 'Ed Sheeran', id: 460649735, coverImgUrl: 'https://img.zcool.cn/community/01307a5d1c2f3aa801211f51b7e52c.png',
+              },
+              {
+                name: 'Perfect', singers: 'Ed Sheeran', id: 505086408, coverImgUrl: 'https://img.zcool.cn/community/01307a5d1c2f3aa801211f51b7e52c.png',
+              },
+              {
+                name: 'Thinking Out Loud', singers: 'Ed Sheeran', id: 30431353, coverImgUrl: 'https://img.zcool.cn/community/01307a5d1c2f3aa801211f51b7e52c.png',
+              },
+              {
+                name: 'Photograph', singers: 'Ed Sheeran', id: 30431354, coverImgUrl: 'https://img.zcool.cn/community/01307a5d1c2f3aa801211f51b7e52c.png',
+              },
+              {
+                name: 'Bad Habits', singers: 'Ed Sheeran', id: 1862195263, coverImgUrl: 'https://img.zcool.cn/community/01307a5d1c2f3aa801211f51b7e52c.png',
+              },
             ],
           },
         ],
@@ -205,11 +275,21 @@ export default {
             description: '韩国男子演唱组合，全球知名K-Pop团体',
             avatar: 'https://img.zcool.cn/community/01907a5d1c2f3aa8012055198c5217.png',
             songs: [
-              { name: 'Dynamite', singers: 'BTS', id: 1482865446, coverImgUrl: 'https://img.zcool.cn/community/01907a5d1c2f3aa8012055198c5217.png' },
-              { name: 'Butter', singers: 'BTS', id: 1868355924, coverImgUrl: 'https://img.zcool.cn/community/01907a5d1c2f3aa8012055198c5217.png' },
-              { name: 'Boy With Luv', singers: 'BTS/Halsey', id: 1363948882, coverImgUrl: 'https://img.zcool.cn/community/01907a5d1c2f3aa8012055198c5217.png' },
-              { name: 'Spring Day', singers: 'BTS', id: 461307168, coverImgUrl: 'https://img.zcool.cn/community/01907a5d1c2f3aa8012055198c5217.png' },
-              { name: 'Fake Love', singers: 'BTS', id: 557581288, coverImgUrl: 'https://img.zcool.cn/community/01907a5d1c2f3aa8012055198c5217.png' },
+              {
+                name: 'Dynamite', singers: 'BTS', id: 1482865446, coverImgUrl: 'https://img.zcool.cn/community/01907a5d1c2f3aa8012055198c5217.png',
+              },
+              {
+                name: 'Butter', singers: 'BTS', id: 1868355924, coverImgUrl: 'https://img.zcool.cn/community/01907a5d1c2f3aa8012055198c5217.png',
+              },
+              {
+                name: 'Boy With Luv', singers: 'BTS/Halsey', id: 1363948882, coverImgUrl: 'https://img.zcool.cn/community/01907a5d1c2f3aa8012055198c5217.png',
+              },
+              {
+                name: 'Spring Day', singers: 'BTS', id: 461307168, coverImgUrl: 'https://img.zcool.cn/community/01907a5d1c2f3aa8012055198c5217.png',
+              },
+              {
+                name: 'Fake Love', singers: 'BTS', id: 557581288, coverImgUrl: 'https://img.zcool.cn/community/01907a5d1c2f3aa8012055198c5217.png',
+              },
             ],
           },
           {
@@ -217,11 +297,21 @@ export default {
             description: '韩国女歌手、演员、主持人',
             avatar: 'https://img.zcool.cn/community/01207a5d1c2f3aa8012055197d7226.png',
             songs: [
-              { name: 'Blueming', singers: 'IU', id: 1415331009, coverImgUrl: 'https://img.zcool.cn/community/01207a5d1c2f3aa8012055197d7226.png' },
-              { name: 'Celebrity', singers: 'IU', id: 1817058609, coverImgUrl: 'https://img.zcool.cn/community/01207a5d1c2f3aa8012055197d7226.png' },
-              { name: 'Palette', singers: 'IU/G-DRAGON', id: 494874093, coverImgUrl: 'https://img.zcool.cn/community/01207a5d1c2f3aa8012055197d7226.png' },
-              { name: 'Through the Night', singers: 'IU', id: 461307169, coverImgUrl: 'https://img.zcool.cn/community/01207a5d1c2f3aa8012055197d7226.png' },
-              { name: 'Good Day', singers: 'IU', id: 28059488, coverImgUrl: 'https://img.zcool.cn/community/01207a5d1c2f3aa8012055197d7226.png' },
+              {
+                name: 'Blueming', singers: 'IU', id: 1415331009, coverImgUrl: 'https://img.zcool.cn/community/01207a5d1c2f3aa8012055197d7226.png',
+              },
+              {
+                name: 'Celebrity', singers: 'IU', id: 1817058609, coverImgUrl: 'https://img.zcool.cn/community/01207a5d1c2f3aa8012055197d7226.png',
+              },
+              {
+                name: 'Palette', singers: 'IU/G-DRAGON', id: 494874093, coverImgUrl: 'https://img.zcool.cn/community/01207a5d1c2f3aa8012055197d7226.png',
+              },
+              {
+                name: 'Through the Night', singers: 'IU', id: 461307169, coverImgUrl: 'https://img.zcool.cn/community/01207a5d1c2f3aa8012055197d7226.png',
+              },
+              {
+                name: 'Good Day', singers: 'IU', id: 28059488, coverImgUrl: 'https://img.zcool.cn/community/01207a5d1c2f3aa8012055197d7226.png',
+              },
             ],
           },
         ],
@@ -231,11 +321,21 @@ export default {
             description: '台湾著名摇滚乐团，华语乐坛最具影响力的乐队之一',
             avatar: 'https://img.zcool.cn/community/01807a5d1c2f3aa801211f51d8e51c.png',
             songs: [
-              { name: '温柔', singers: '五月天', id: 386538, coverImgUrl: 'https://img.zcool.cn/community/01807a5d1c2f3aa801211f51d8e51c.png' },
-              { name: '倔强', singers: '五月天', id: 386539, coverImgUrl: 'https://img.zcool.cn/community/01807a5d1c2f3aa801211f51d8e51c.png' },
-              { name: '突然好想你', singers: '五月天', id: 386540, coverImgUrl: 'https://img.zcool.cn/community/01807a5d1c2f3aa801211f51d8e51c.png' },
-              { name: '干杯', singers: '五月天', id: 28718338, coverImgUrl: 'https://img.zcool.cn/community/01807a5d1c2f3aa801211f51d8e51c.png' },
-              { name: '后来的我们', singers: '五月天', id: 479385629, coverImgUrl: 'https://img.zcool.cn/community/01807a5d1c2f3aa801211f51d8e51c.png' },
+              {
+                name: '温柔', singers: '五月天', id: 386538, coverImgUrl: 'https://img.zcool.cn/community/01807a5d1c2f3aa801211f51d8e51c.png',
+              },
+              {
+                name: '倔强', singers: '五月天', id: 386539, coverImgUrl: 'https://img.zcool.cn/community/01807a5d1c2f3aa801211f51d8e51c.png',
+              },
+              {
+                name: '突然好想你', singers: '五月天', id: 386540, coverImgUrl: 'https://img.zcool.cn/community/01807a5d1c2f3aa801211f51d8e51c.png',
+              },
+              {
+                name: '干杯', singers: '五月天', id: 28718338, coverImgUrl: 'https://img.zcool.cn/community/01807a5d1c2f3aa801211f51d8e51c.png',
+              },
+              {
+                name: '后来的我们', singers: '五月天', id: 479385629, coverImgUrl: 'https://img.zcool.cn/community/01807a5d1c2f3aa801211f51d8e51c.png',
+              },
             ],
           },
           {
@@ -243,11 +343,21 @@ export default {
             description: '台湾独立乐团，以独特的音乐风格著称',
             avatar: 'https://img.zcool.cn/community/01707a5d1c2f3aa801211f51c7e51a.png',
             songs: [
-              { name: '小情歌', singers: '苏打绿', id: 376033, coverImgUrl: 'https://img.zcool.cn/community/01707a5d1c2f3aa801211f51c7e51a.png' },
-              { name: '无与伦比的美丽', singers: '苏打绿', id: 376034, coverImgUrl: 'https://img.zcool.cn/community/01707a5d1c2f3aa801211f51c7e51a.png' },
-              { name: '我好想你', singers: '苏打绿', id: 28718340, coverImgUrl: 'https://img.zcool.cn/community/01707a5d1c2f3aa801211f51c7e51a.png' },
-              { name: '他夏了夏天', singers: '苏打绿', id: 376035, coverImgUrl: 'https://img.zcool.cn/community/01707a5d1c2f3aa801211f51c7e51a.png' },
-              { name: '再遇见', singers: '苏打绿', id: 28718341, coverImgUrl: 'https://img.zcool.cn/community/01707a5d1c2f3aa801211f51c7e51a.png' },
+              {
+                name: '小情歌', singers: '苏打绿', id: 376033, coverImgUrl: 'https://img.zcool.cn/community/01707a5d1c2f3aa801211f51c7e51a.png',
+              },
+              {
+                name: '无与伦比的美丽', singers: '苏打绿', id: 376034, coverImgUrl: 'https://img.zcool.cn/community/01707a5d1c2f3aa801211f51c7e51a.png',
+              },
+              {
+                name: '我好想你', singers: '苏打绿', id: 28718340, coverImgUrl: 'https://img.zcool.cn/community/01707a5d1c2f3aa801211f51c7e51a.png',
+              },
+              {
+                name: '他夏了夏天', singers: '苏打绿', id: 376035, coverImgUrl: 'https://img.zcool.cn/community/01707a5d1c2f3aa801211f51c7e51a.png',
+              },
+              {
+                name: '再遇见', singers: '苏打绿', id: 28718341, coverImgUrl: 'https://img.zcool.cn/community/01707a5d1c2f3aa801211f51c7e51a.png',
+              },
             ],
           },
         ],
@@ -257,11 +367,21 @@ export default {
             description: '华语乐坛传奇天后，永恒的经典',
             avatar: 'https://img.zcool.cn/community/01407a5d1c2f3aa801205519757221.png',
             songs: [
-              { name: '月亮代表我的心', singers: '邓丽君', id: 5258912, coverImgUrl: 'https://img.zcool.cn/community/01407a5d1c2f3aa801205519757221.png' },
-              { name: '甜蜜蜜', singers: '邓丽君', id: 5258913, coverImgUrl: 'https://img.zcool.cn/community/01407a5d1c2f3aa801205519757221.png' },
-              { name: '夜来香', singers: '邓丽君', id: 5258914, coverImgUrl: 'https://img.zcool.cn/community/01407a5d1c2f3aa801205519757221.png' },
-              { name: '小城故事', singers: '邓丽君', id: 5258915, coverImgUrl: 'https://img.zcool.cn/community/01407a5d1c2f3aa801205519757221.png' },
-              { name: '我只在乎你', singers: '邓丽君', id: 5258916, coverImgUrl: 'https://img.zcool.cn/community/01407a5d1c2f3aa801205519757221.png' },
+              {
+                name: '月亮代表我的心', singers: '邓丽君', id: 5258912, coverImgUrl: 'https://img.zcool.cn/community/01407a5d1c2f3aa801205519757221.png',
+              },
+              {
+                name: '甜蜜蜜', singers: '邓丽君', id: 5258913, coverImgUrl: 'https://img.zcool.cn/community/01407a5d1c2f3aa801205519757221.png',
+              },
+              {
+                name: '夜来香', singers: '邓丽君', id: 5258914, coverImgUrl: 'https://img.zcool.cn/community/01407a5d1c2f3aa801205519757221.png',
+              },
+              {
+                name: '小城故事', singers: '邓丽君', id: 5258915, coverImgUrl: 'https://img.zcool.cn/community/01407a5d1c2f3aa801205519757221.png',
+              },
+              {
+                name: '我只在乎你', singers: '邓丽君', id: 5258916, coverImgUrl: 'https://img.zcool.cn/community/01407a5d1c2f3aa801205519757221.png',
+              },
             ],
           },
           {
@@ -269,11 +389,21 @@ export default {
             description: '香港乐坛传奇，永远的哥哥',
             avatar: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png',
             songs: [
-              { name: '当年情', singers: '张国荣', id: 191232, coverImgUrl: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png' },
-              { name: '沉默是金', singers: '张国荣', id: 191233, coverImgUrl: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png' },
-              { name: '风继续吹', singers: '张国荣', id: 191234, coverImgUrl: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png' },
-              { name: '倩女幽魂', singers: '张国荣', id: 191235, coverImgUrl: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png' },
-              { name: '我', singers: '张国荣', id: 191236, coverImgUrl: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png' },
+              {
+                name: '当年情', singers: '张国荣', id: 191232, coverImgUrl: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png',
+              },
+              {
+                name: '沉默是金', singers: '张国荣', id: 191233, coverImgUrl: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png',
+              },
+              {
+                name: '风继续吹', singers: '张国荣', id: 191234, coverImgUrl: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png',
+              },
+              {
+                name: '倩女幽魂', singers: '张国荣', id: 191235, coverImgUrl: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png',
+              },
+              {
+                name: '我', singers: '张国荣', id: 191236, coverImgUrl: 'https://img.zcool.cn/community/01607a5d1c2f3aa801205519880142.png',
+              },
             ],
           },
         ],

@@ -34,6 +34,9 @@
       <div class="login-btn-container">
         <input class="login-btn" type="submit" value="登录">
       </div>
+      <div class="register-link-container">
+        <span class="register-link" @click="goToRegister">没有账户？去注册</span>
+      </div>
     </form>
     <reminder :word="reminderWord" :ifShow="reminderFlag" :callback="resetReminder"></reminder>
   </section>
@@ -46,6 +49,7 @@ import Reminder from '../../components/Reminder.vue';
 import { login } from '../../api/Login';
 
 export default {
+  name: 'Login',
   data() {
     return {
       tel: null,
@@ -59,23 +63,60 @@ export default {
     cleanTel() {
       this.tel = null;
     },
-    async tryToLogin(e) {
-      e.preventDefault(); // 防止表单提交的默认行为：刷新当前页面
-      console.log(1);
-      try {
-        const res = await login(this.tel, this.password);
-        localStorage.setItem('uid', res.account.id); // 先将用户的id即uid存储在localStorage里
-        await this.getThenSetLoginStatus(); // 更新vuex里的登录状态
-        this.$router.replace('/my');
-        // debugger;
-      } catch (error) {
-        console.dir(error, 'failed');
-        this.reminderFlag = true;
-        this.reminderWord = error.msg;
-      }
+    goToRegister() {
+      this.$router.replace('/register');
     },
     resetReminder() {
       this.reminderFlag = false;
+    },
+    async tryToLogin(e) {
+      e.preventDefault();
+
+      if (!this.tel || this.tel.length !== 11) {
+        this.reminderFlag = true;
+        this.reminderWord = '请输入11位有效手机号';
+        return;
+      }
+
+      if (!this.password) {
+        this.reminderFlag = true;
+        this.reminderWord = '请输入密码';
+        return;
+      }
+
+      const users = JSON.parse(localStorage.getItem('users') || '[]');
+      const user = users.find(u => u.tel === this.tel);
+
+      if (!user) {
+        this.reminderFlag = true;
+        this.reminderWord = '账号错误，请检查手机号是否正确';
+        return;
+      }
+
+      if (user.password !== this.password) {
+        this.reminderFlag = true;
+        this.reminderWord = '密码错误，请重新输入';
+        return;
+      }
+
+      localStorage.setItem('uid', user.id);
+      localStorage.setItem('currentUser', JSON.stringify(user));
+
+      try {
+        const res = await login(this.tel, this.password);
+        localStorage.setItem('uid', res.account.id);
+        await this.getThenSetLoginStatus();
+      } catch (error) {
+        console.log('后端登录失败，使用本地模拟登录');
+        this.$store.commit('UPDATE_LOGIN_STATUS', true);
+      }
+
+      this.reminderFlag = true;
+      this.reminderWord = '登录成功！';
+
+      setTimeout(() => {
+        this.$router.replace('/my');
+      }, 1000);
     },
   },
   components: {
@@ -123,6 +164,16 @@ export default {
       height: 0.4rem;
       border-radius: 0.2rem;
       font-size: 16px;
+    }
+  }
+  .register-link-container {
+    text-align: center;
+    margin-top: 0.2rem;
+    .register-link {
+      color: #d44439;
+      font-size: 14px;
+      text-decoration: underline;
+      cursor: pointer;
     }
   }
 }
