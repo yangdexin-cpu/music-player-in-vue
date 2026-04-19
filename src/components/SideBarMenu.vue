@@ -15,7 +15,57 @@
         <h1 class="nickname">{{nickname}}</h1>
       </div>
     </div>
-    <div class="menu-body"></div>
+    <div class="menu-body">
+      <ul class="menu-list">
+        <li class="menu-item" @click="handleMenuItem('setting')">
+          <i class="iconfont icon-suo"></i>
+          <span class="menu-text">设置</span>
+          <i class="iconfont icon-flow arrow"></i>
+        </li>
+        <li class="menu-item" @click="handleMenuItem('clean')">
+          <i class="iconfont icon-chahao"></i>
+          <span class="menu-text">清理占用空间</span>
+          <i class="iconfont icon-flow arrow"></i>
+        </li>
+        <li class="menu-item" @click="handleMenuItem('minor')">
+          <i class="iconfont icon-yinyue"></i>
+          <span class="menu-text">未成年人模式</span>
+          <i class="iconfont icon-flow arrow"></i>
+        </li>
+        <li class="menu-item" @click="handleMenuItem('ringtone')">
+          <i class="iconfont icon-erji"></i>
+          <span class="menu-text">铃声专区</span>
+          <i class="iconfont icon-flow arrow"></i>
+        </li>
+        <li class="menu-item" @click="handleMenuItem('timer')">
+          <i class="iconfont icon-rili"></i>
+          <span class="menu-text">定时关闭</span>
+          <i class="iconfont icon-flow arrow"></i>
+        </li>
+        <template v-if="loginStatus">
+          <li class="menu-item" @click="handleMenuItem('dress')">
+            <i class="iconfont icon-aixin"></i>
+            <span class="menu-text">装扮中心</span>
+            <i class="iconfont icon-flow arrow"></i>
+          </li>
+          <li class="menu-item" @click="handleMenuItem('creator')">
+            <i class="iconfont icon-icon--"></i>
+            <span class="menu-text">创作者中心</span>
+            <i class="iconfont icon-flow arrow"></i>
+          </li>
+          <li class="menu-item" @click="handleMenuItem('security')">
+            <i class="iconfont icon-suo"></i>
+            <span class="menu-text">安全中心</span>
+            <i class="iconfont icon-flow arrow"></i>
+          </li>
+          <li class="menu-item" @click="handleMenuItem('logout')">
+            <i class="iconfont icon-guanji"></i>
+            <span class="menu-text">注销账号</span>
+            <i class="iconfont icon-flow arrow"></i>
+          </li>
+        </template>
+      </ul>
+    </div>
     <div class="menu-footer" v-if="loginStatus">
       <div class="btn-wrap">
         <button class="logout-btn" @click="logoutThenUpdateLoginStatus">
@@ -61,7 +111,9 @@ export default {
     async logoutThenUpdateLoginStatus() {
       try {
         await logout();
-        this.getThenSetLoginStatus(); // 更新vuex里的登录状态
+        localStorage.removeItem('uid');
+        localStorage.removeItem('currentUser');
+        this.getThenSetLoginStatus();
       } catch (error) {
         console.log(error);
       }
@@ -70,6 +122,39 @@ export default {
       this.$props.children[1].slideout.close();
       this.$router.push('/login');
     },
+    handleMenuItem(type) {
+      switch (type) {
+        case 'setting':
+          console.log('点击了设置');
+          break;
+        case 'clean':
+          console.log('点击了清理占用空间');
+          break;
+        case 'minor':
+          console.log('点击了未成年人模式');
+          break;
+        case 'ringtone':
+          console.log('点击了铃声专区');
+          break;
+        case 'timer':
+          console.log('点击了定时关闭');
+          break;
+        case 'dress':
+          console.log('点击了装扮中心');
+          break;
+        case 'creator':
+          console.log('点击了创作者中心');
+          break;
+        case 'security':
+          console.log('点击了安全中心');
+          break;
+        case 'logout':
+          console.log('点击了注销账号');
+          break;
+        default:
+          break;
+      }
+    },
   },
 };
 </script>
@@ -77,6 +162,8 @@ export default {
 <style scoped lang='less'>
 .side-bar-menu {
   position: relative;
+  height: 100vh;
+  background: #fff;
   .menu-top {
     height: 1.7rem;
     padding-top: 0.4rem;
@@ -112,19 +199,49 @@ export default {
         font-weight: 400;
         font-size: 18px;
         text-align: center;
+        color: #fff;
       }
     }
   }
   .menu-body {
-    height: 10rem;
     background: #fff;
+    overflow-y: auto;
+    padding-bottom: 0.6rem;
+  }
+  .menu-list {
+    padding: 0.1rem 0;
+    .menu-item {
+      display: flex;
+      align-items: center;
+      padding: 0.15rem 0.2rem;
+      color: #333;
+      font-size: 0.15rem;
+      border-bottom: 1px solid #f0f0f0;
+      &:active {
+        background: #f5f5f5;
+      }
+      .iconfont {
+        font-size: 0.2rem;
+        color: #d44439;
+      }
+      .menu-text {
+        flex: 1;
+        margin-left: 0.15rem;
+      }
+      .arrow {
+        font-size: 0.14rem;
+        color: #ccc;
+        transform: rotate(270deg);
+      }
+    }
   }
   .menu-footer {
     position: fixed;
-    width: 85%; // todo: 这个footer以div为定位基准元素，如果改为以menu为基准元素？
+    width: 85%;
     bottom: 0;
     padding: 0.1rem;
     border-top: 1px solid #e4e4e4;
+    background: #fff;
     .btn-wrap {
       display: flex;
       justify-content: space-around;
@@ -132,6 +249,11 @@ export default {
       .iconfont {
         font-size: 16px;
         font-weight: 300;
+        color: #d44439;
+      }
+      .logout-btn {
+        padding: 0.1rem 0.3rem;
+        border-radius: 0.04rem;
       }
     }
   }
