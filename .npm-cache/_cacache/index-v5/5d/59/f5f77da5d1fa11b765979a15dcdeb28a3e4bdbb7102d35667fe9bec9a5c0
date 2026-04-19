@@ -1,0 +1,2 @@
+
+fa3273b11d50468482de74a6c91d9c6874321046	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/string-width/download/string-width-3.0.0.tgz","integrity":null,"time":1776564128078,"size":"262","metadata":{"time":1776564128078,"url":"http://registry.npm.taobao.org/string-width/download/string-width-3.0.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/string-width/download/string-width-3.0.0.tgz"},"options":{"compress":true},"status":301}}

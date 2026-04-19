@@ -1,0 +1,2 @@
+
+097209a91c1c112e06a77a5cc1d46ce376752e36	{"key":"make-fetch-happen:request-cache:https://registry.npm.taobao.org/range-parser/download/range-parser-1.2.1.tgz","integrity":null,"time":1776564127687,"size":"262","metadata":{"time":1776564127687,"url":"https://registry.npm.taobao.org/range-parser/download/range-parser-1.2.1.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/range-parser/download/range-parser-1.2.1.tgz"},"options":{"compress":true},"status":301}}

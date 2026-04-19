@@ -1,0 +1,2 @@
+
+dd40f126eed72cffe0f608437ff64c64dd3f7857	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/file-entry-cache/download/file-entry-cache-5.0.1.tgz","integrity":null,"time":1776564128114,"size":"262","metadata":{"time":1776564128114,"url":"http://registry.npm.taobao.org/file-entry-cache/download/file-entry-cache-5.0.1.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/file-entry-cache/download/file-entry-cache-5.0.1.tgz"},"options":{"compress":true},"status":301}}

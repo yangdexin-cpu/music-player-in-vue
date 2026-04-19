@@ -1,0 +1,2 @@
+
+05070bdb49c81c9108fc7bcfbe354d1e7c487549	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/restore-cursor/download/restore-cursor-2.0.0.tgz","integrity":null,"time":1776564127312,"size":"262","metadata":{"time":1776564127312,"url":"http://registry.npm.taobao.org/restore-cursor/download/restore-cursor-2.0.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/restore-cursor/download/restore-cursor-2.0.0.tgz"},"options":{"compress":true},"status":301}}

@@ -1,0 +1,2 @@
+
+e5ba05d9c941df6afb31b64e31dc65351f7e0682	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/parent-module/download/parent-module-1.0.0.tgz","integrity":null,"time":1776564127364,"size":"262","metadata":{"time":1776564127364,"url":"http://registry.npm.taobao.org/parent-module/download/parent-module-1.0.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/parent-module/download/parent-module-1.0.0.tgz"},"options":{"compress":true},"status":301}}

@@ -1,0 +1,2 @@
+
+c85f92489b63589be2a30b3a30fd42da1f03d3b8	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/promise/download/promise-7.3.1.tgz","integrity":null,"time":1776564127336,"size":"262","metadata":{"time":1776564127336,"url":"http://registry.npm.taobao.org/promise/download/promise-7.3.1.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/promise/download/promise-7.3.1.tgz"},"options":{"compress":true},"status":301}}

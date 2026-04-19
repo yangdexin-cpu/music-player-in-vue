@@ -1,0 +1,2 @@
+
+be6fd0c89210b5972648bb273587e529263fe81a	{"key":"make-fetch-happen:request-cache:https://registry.npm.taobao.org/stream-each/download/stream-each-1.2.3.tgz","integrity":null,"time":1776564127402,"size":"262","metadata":{"time":1776564127402,"url":"https://registry.npm.taobao.org/stream-each/download/stream-each-1.2.3.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/stream-each/download/stream-each-1.2.3.tgz"},"options":{"compress":true},"status":301}}

@@ -1,0 +1,2 @@
+
+25efdfd5479f02cd4b2485aab284e8a446bdef0a	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/tslib/download/tslib-1.9.3.tgz","integrity":null,"time":1776564127242,"size":"262","metadata":{"time":1776564127242,"url":"http://registry.npm.taobao.org/tslib/download/tslib-1.9.3.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/tslib/download/tslib-1.9.3.tgz"},"options":{"compress":true},"status":301}}

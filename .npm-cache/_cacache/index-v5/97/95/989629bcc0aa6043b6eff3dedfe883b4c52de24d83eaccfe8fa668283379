@@ -1,0 +1,2 @@
+
+a8ea82de89275e96a8b51c78ef79344b8ce20e23	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/esutils/download/esutils-2.0.2.tgz","integrity":null,"time":1776564127682,"size":"262","metadata":{"time":1776564127682,"url":"http://registry.npm.taobao.org/esutils/download/esutils-2.0.2.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/esutils/download/esutils-2.0.2.tgz"},"options":{"compress":true},"status":301}}

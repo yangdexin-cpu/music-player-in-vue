@@ -1,0 +1,2 @@
+
+1f9d5865cc5a59b5df55d77ab06f5700acd74419	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/form-data/download/form-data-2.3.3.tgz","integrity":null,"time":1776564127584,"size":"262","metadata":{"time":1776564127584,"url":"http://registry.npm.taobao.org/form-data/download/form-data-2.3.3.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/form-data/download/form-data-2.3.3.tgz"},"options":{"compress":true},"status":301}}

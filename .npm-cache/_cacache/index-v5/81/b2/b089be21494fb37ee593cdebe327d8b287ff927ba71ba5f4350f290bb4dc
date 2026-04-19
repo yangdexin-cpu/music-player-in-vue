@@ -1,0 +1,2 @@
+
+f41f9555b056aa8c6128f661dec2b970046ed17a	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/load-json-file/download/load-json-file-2.0.0.tgz","integrity":null,"time":1776564127420,"size":"262","metadata":{"time":1776564127420,"url":"http://registry.npm.taobao.org/load-json-file/download/load-json-file-2.0.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/load-json-file/download/load-json-file-2.0.0.tgz"},"options":{"compress":true},"status":301}}

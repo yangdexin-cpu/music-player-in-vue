@@ -1,0 +1,2 @@
+
+a3cb2e8f988820d5de522b7ebbd58c2e571b6030	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/pkg-dir/download/pkg-dir-2.0.0.tgz","integrity":null,"time":1776564128022,"size":"262","metadata":{"time":1776564128022,"url":"http://registry.npm.taobao.org/pkg-dir/download/pkg-dir-2.0.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/pkg-dir/download/pkg-dir-2.0.0.tgz"},"options":{"compress":true},"status":301}}

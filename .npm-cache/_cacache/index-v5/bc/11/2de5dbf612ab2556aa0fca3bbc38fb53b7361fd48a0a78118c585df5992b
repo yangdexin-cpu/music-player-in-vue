@@ -1,0 +1,2 @@
+
+a912f8295243fcf619c9fcce2651549742495b57	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/assert-plus/download/assert-plus-1.0.0.tgz","integrity":null,"time":1776564127870,"size":"262","metadata":{"time":1776564127870,"url":"http://registry.npm.taobao.org/assert-plus/download/assert-plus-1.0.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/assert-plus/download/assert-plus-1.0.0.tgz"},"options":{"compress":true},"status":301}}

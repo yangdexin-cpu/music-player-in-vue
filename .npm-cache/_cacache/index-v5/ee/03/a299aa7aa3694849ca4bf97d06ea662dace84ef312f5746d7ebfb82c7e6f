@@ -1,0 +1,2 @@
+
+51d8ba5bb1ada2eb5955c5e6b2093bdf8af025f6	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/big.js/download/big.js-5.2.2.tgz","integrity":null,"time":1776564127869,"size":"262","metadata":{"time":1776564127869,"url":"http://registry.npm.taobao.org/big.js/download/big.js-5.2.2.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/big.js/download/big.js-5.2.2.tgz"},"options":{"compress":true},"status":301}}

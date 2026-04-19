@@ -1,0 +1,2 @@
+
+50d929502f565be24f35275ac63ff686a4b9db08	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/tough-cookie/download/tough-cookie-2.4.3.tgz","integrity":null,"time":1776564127250,"size":"262","metadata":{"time":1776564127250,"url":"http://registry.npm.taobao.org/tough-cookie/download/tough-cookie-2.4.3.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/tough-cookie/download/tough-cookie-2.4.3.tgz"},"options":{"compress":true},"status":301}}

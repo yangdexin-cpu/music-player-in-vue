@@ -1,0 +1,2 @@
+
+f8554b9e41f7d4e60aa4be91484080c3eb555125	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/mime-db/download/mime-db-1.38.0.tgz","integrity":null,"time":1776564127418,"size":"262","metadata":{"time":1776564127418,"url":"http://registry.npm.taobao.org/mime-db/download/mime-db-1.38.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/mime-db/download/mime-db-1.38.0.tgz"},"options":{"compress":true},"status":301}}

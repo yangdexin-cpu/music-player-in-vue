@@ -1,0 +1,2 @@
+
+f598324498fc1bb918ae9167b63063791fb18b0e	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/regexpp/download/regexpp-2.0.1.tgz","integrity":null,"time":1776564128111,"size":"262","metadata":{"time":1776564128111,"url":"http://registry.npm.taobao.org/regexpp/download/regexpp-2.0.1.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/regexpp/download/regexpp-2.0.1.tgz"},"options":{"compress":true},"status":301}}

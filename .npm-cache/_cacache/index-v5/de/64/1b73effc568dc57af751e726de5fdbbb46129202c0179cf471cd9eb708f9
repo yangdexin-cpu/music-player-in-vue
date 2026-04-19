@@ -1,0 +1,2 @@
+
+95ff4303ed9e51ecbfc08ad872a29aed6cd0fd67	{"key":"make-fetch-happen:request-cache:https://registry.npm.taobao.org/bonjour/download/bonjour-3.5.0.tgz","integrity":null,"time":1776564128653,"size":"262","metadata":{"time":1776564128652,"url":"https://registry.npm.taobao.org/bonjour/download/bonjour-3.5.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:05 GMT","location":"https://registry.npmmirror.com/bonjour/download/bonjour-3.5.0.tgz"},"options":{"compress":true},"status":301}}

@@ -1,0 +1,2 @@
+
+68538a8afada973cf158d08f737a9465f79570db	{"key":"make-fetch-happen:request-cache:https://registry.npm.taobao.org/vary/download/vary-1.1.2.tgz","integrity":null,"time":1776564127295,"size":"262","metadata":{"time":1776564127295,"url":"https://registry.npm.taobao.org/vary/download/vary-1.1.2.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/vary/download/vary-1.1.2.tgz"},"options":{"compress":true},"status":301}}

@@ -1,0 +1,2 @@
+
+5a908122461577a31f2fcd35e08b613b1173b433	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/emoji-regex/download/emoji-regex-7.0.3.tgz","integrity":null,"time":1776564127748,"size":"262","metadata":{"time":1776564127748,"url":"http://registry.npm.taobao.org/emoji-regex/download/emoji-regex-7.0.3.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/emoji-regex/download/emoji-regex-7.0.3.tgz"},"options":{"compress":true},"status":301}}

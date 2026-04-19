@@ -1,0 +1,2 @@
+
+cd0b56c45356686285f169a8e1e871efcc0768f6	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/parse-asn1/download/parse-asn1-5.1.4.tgz","integrity":null,"time":1776564127364,"size":"262","metadata":{"time":1776564127364,"url":"http://registry.npm.taobao.org/parse-asn1/download/parse-asn1-5.1.4.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/parse-asn1/download/parse-asn1-5.1.4.tgz"},"options":{"compress":true},"status":301}}

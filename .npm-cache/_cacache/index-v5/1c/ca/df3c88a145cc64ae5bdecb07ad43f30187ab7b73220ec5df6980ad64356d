@@ -1,0 +1,2 @@
+
+aed6ef82421f340ff6cb80213c583eea1fd60b5c	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/once/download/once-1.4.0.tgz","integrity":null,"time":1776564127385,"size":"262","metadata":{"time":1776564127385,"url":"http://registry.npm.taobao.org/once/download/once-1.4.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/once/download/once-1.4.0.tgz"},"options":{"compress":true},"status":301}}

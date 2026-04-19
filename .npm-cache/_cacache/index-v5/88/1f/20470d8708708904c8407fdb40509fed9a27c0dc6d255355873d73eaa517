@@ -1,0 +1,2 @@
+
+81e583a975d2cd2984d0a12bfbce18f93b68bb76	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/estraverse/download/estraverse-4.2.0.tgz","integrity":null,"time":1776564127710,"size":"262","metadata":{"time":1776564127709,"url":"http://registry.npm.taobao.org/estraverse/download/estraverse-4.2.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/estraverse/download/estraverse-4.2.0.tgz"},"options":{"compress":true},"status":301}}

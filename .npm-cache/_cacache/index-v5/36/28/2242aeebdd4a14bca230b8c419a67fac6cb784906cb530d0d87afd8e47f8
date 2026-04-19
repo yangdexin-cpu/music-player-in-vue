@@ -1,0 +1,2 @@
+
+df03c5d761c39b23f4ac0aaebd991b515d2c1041	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/mkdirp/download/mkdirp-0.5.1.tgz","integrity":null,"time":1776564127402,"size":"262","metadata":{"time":1776564127402,"url":"http://registry.npm.taobao.org/mkdirp/download/mkdirp-0.5.1.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/mkdirp/download/mkdirp-0.5.1.tgz"},"options":{"compress":true},"status":301}}

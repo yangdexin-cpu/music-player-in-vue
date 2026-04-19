@@ -1,0 +1,2 @@
+
+7e7002d3067ec53f8a32897962f0b65b051ff90b	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/elliptic/download/elliptic-6.4.1.tgz","integrity":null,"time":1776564127750,"size":"262","metadata":{"time":1776564127750,"url":"http://registry.npm.taobao.org/elliptic/download/elliptic-6.4.1.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/elliptic/download/elliptic-6.4.1.tgz"},"options":{"compress":true},"status":301}}

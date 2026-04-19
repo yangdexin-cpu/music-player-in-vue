@@ -1,0 +1,2 @@
+
+60634a1b38622a0fbb2b8e4d347810bac9fa03b1	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/mute-stream/download/mute-stream-0.0.7.tgz","integrity":null,"time":1776564127393,"size":"262","metadata":{"time":1776564127393,"url":"http://registry.npm.taobao.org/mute-stream/download/mute-stream-0.0.7.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/mute-stream/download/mute-stream-0.0.7.tgz"},"options":{"compress":true},"status":301}}

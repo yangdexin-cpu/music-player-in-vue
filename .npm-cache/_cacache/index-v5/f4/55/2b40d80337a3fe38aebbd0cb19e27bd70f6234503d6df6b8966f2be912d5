@@ -1,0 +1,2 @@
+
+4d84281a9bf6d11446ed3bd3b014b6a5237292fb	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/figures/download/figures-2.0.0.tgz","integrity":null,"time":1776564127679,"size":"262","metadata":{"time":1776564127679,"url":"http://registry.npm.taobao.org/figures/download/figures-2.0.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/figures/download/figures-2.0.0.tgz"},"options":{"compress":true},"status":301}}

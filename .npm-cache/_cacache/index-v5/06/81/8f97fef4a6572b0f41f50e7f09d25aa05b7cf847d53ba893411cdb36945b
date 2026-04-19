@@ -1,0 +1,2 @@
+
+c921af94fdb01bdf9d4791e6160133537411acc5	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/url/download/url-0.11.0.tgz","integrity":null,"time":1776564127213,"size":"262","metadata":{"time":1776564127213,"url":"http://registry.npm.taobao.org/url/download/url-0.11.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/url/download/url-0.11.0.tgz"},"options":{"compress":true},"status":301}}

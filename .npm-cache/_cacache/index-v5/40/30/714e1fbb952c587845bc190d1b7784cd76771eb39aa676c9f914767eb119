@@ -1,0 +1,2 @@
+
+40879719350c7560aac68b23909b144a628583bc	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/oauth-sign/download/oauth-sign-0.9.0.tgz","integrity":null,"time":1776564127389,"size":"262","metadata":{"time":1776564127389,"url":"http://registry.npm.taobao.org/oauth-sign/download/oauth-sign-0.9.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/oauth-sign/download/oauth-sign-0.9.0.tgz"},"options":{"compress":true},"status":301}}

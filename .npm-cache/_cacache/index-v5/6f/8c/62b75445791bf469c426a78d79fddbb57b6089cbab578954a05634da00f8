@@ -1,0 +1,2 @@
+
+1ed116fd1077efd223e3588e83a7af34000effb3	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/har-validator/download/har-validator-5.1.3.tgz","integrity":null,"time":1776564127508,"size":"262","metadata":{"time":1776564127508,"url":"http://registry.npm.taobao.org/har-validator/download/har-validator-5.1.3.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/har-validator/download/har-validator-5.1.3.tgz"},"options":{"compress":true},"status":301}}

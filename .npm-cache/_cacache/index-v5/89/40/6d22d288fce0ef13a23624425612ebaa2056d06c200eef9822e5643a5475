@@ -1,0 +1,2 @@
+
+91cdac66b919075a51a0d6cf0e9a69a613d82be2	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/rxjs/download/rxjs-6.4.0.tgz","integrity":null,"time":1776564127306,"size":"262","metadata":{"time":1776564127306,"url":"http://registry.npm.taobao.org/rxjs/download/rxjs-6.4.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/rxjs/download/rxjs-6.4.0.tgz"},"options":{"compress":true},"status":301}}

@@ -1,0 +1,2 @@
+
+3087bd4a2b1cb8ff81ebaa7f8f5dd909f96ee1c1	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/lodash/download/lodash-4.17.11.tgz","integrity":null,"time":1776564127418,"size":"262","metadata":{"time":1776564127418,"url":"http://registry.npm.taobao.org/lodash/download/lodash-4.17.11.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/lodash/download/lodash-4.17.11.tgz"},"options":{"compress":true},"status":301}}

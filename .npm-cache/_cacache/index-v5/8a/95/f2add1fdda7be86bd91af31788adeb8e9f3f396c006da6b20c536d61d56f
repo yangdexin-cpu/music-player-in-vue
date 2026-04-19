@@ -1,0 +1,2 @@
+
+2fe1555cd0b9aba32e1343622595acf86d41fbfd	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/slice-ansi/download/slice-ansi-2.1.0.tgz","integrity":null,"time":1776564128092,"size":"262","metadata":{"time":1776564128092,"url":"http://registry.npm.taobao.org/slice-ansi/download/slice-ansi-2.1.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/slice-ansi/download/slice-ansi-2.1.0.tgz"},"options":{"compress":true},"status":301}}

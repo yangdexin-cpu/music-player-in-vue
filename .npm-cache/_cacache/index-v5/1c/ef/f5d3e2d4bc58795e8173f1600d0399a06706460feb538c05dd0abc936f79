@@ -1,0 +1,2 @@
+
+8701ce54cb8fe46a4c8bedc939963873543280cb	{"key":"make-fetch-happen:request-cache:https://registry.npm.taobao.org/spdy/download/spdy-4.0.0.tgz","integrity":null,"time":1776564127417,"size":"262","metadata":{"time":1776564127417,"url":"https://registry.npm.taobao.org/spdy/download/spdy-4.0.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/spdy/download/spdy-4.0.0.tgz"},"options":{"compress":true},"status":301}}

@@ -1,0 +1,2 @@
+
+78a6d4e623aa0ce6ba8bcb7b2905ec8a01268cea	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/strip-bom/download/strip-bom-3.0.0.tgz","integrity":null,"time":1776564127273,"size":"262","metadata":{"time":1776564127272,"url":"http://registry.npm.taobao.org/strip-bom/download/strip-bom-3.0.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/strip-bom/download/strip-bom-3.0.0.tgz"},"options":{"compress":true},"status":301}}

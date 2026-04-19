@@ -1,0 +1,2 @@
+
+aabfd65f8d2433cc33c886e52e5ac083b1cba242	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/eslint/download/eslint-5.14.1.tgz","integrity":null,"time":1776564127722,"size":"262","metadata":{"time":1776564127722,"url":"http://registry.npm.taobao.org/eslint/download/eslint-5.14.1.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/eslint/download/eslint-5.14.1.tgz"},"options":{"compress":true},"status":301}}

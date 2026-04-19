@@ -1,0 +1,2 @@
+
+71aa86a954aa9898d5d281324f5228a5d1f3db55	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/argparse/download/argparse-1.0.10.tgz","integrity":null,"time":1776564127915,"size":"262","metadata":{"time":1776564127915,"url":"http://registry.npm.taobao.org/argparse/download/argparse-1.0.10.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/argparse/download/argparse-1.0.10.tgz"},"options":{"compress":true},"status":301}}

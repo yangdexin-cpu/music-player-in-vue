@@ -1,0 +1,2 @@
+
+95de607c15fabe0c49c1f8889b6ce32d0dc328de	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/has/download/has-1.0.3.tgz","integrity":null,"time":1776564127505,"size":"262","metadata":{"time":1776564127505,"url":"http://registry.npm.taobao.org/has/download/has-1.0.3.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/has/download/has-1.0.3.tgz"},"options":{"compress":true},"status":301}}

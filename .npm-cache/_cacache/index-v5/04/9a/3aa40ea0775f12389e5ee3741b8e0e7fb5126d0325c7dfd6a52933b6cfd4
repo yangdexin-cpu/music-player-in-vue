@@ -1,0 +1,2 @@
+
+7781ee9e735649fb0a278f6d9a6e7f6f7a4ea1b2	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/object.entries/download/object.entries-1.1.0.tgz","integrity":null,"time":1776564127385,"size":"262","metadata":{"time":1776564127385,"url":"http://registry.npm.taobao.org/object.entries/download/object.entries-1.1.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/object.entries/download/object.entries-1.1.0.tgz"},"options":{"compress":true},"status":301}}

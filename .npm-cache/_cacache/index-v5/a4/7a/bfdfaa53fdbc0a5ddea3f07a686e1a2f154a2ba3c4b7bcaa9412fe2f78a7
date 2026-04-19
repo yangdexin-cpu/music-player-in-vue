@@ -1,0 +1,2 @@
+
+3fa2932bc945828fd66aae42fa41aa8308d514f7	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/jsprim/download/jsprim-1.4.1.tgz","integrity":null,"time":1776564127431,"size":"262","metadata":{"time":1776564127431,"url":"http://registry.npm.taobao.org/jsprim/download/jsprim-1.4.1.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/jsprim/download/jsprim-1.4.1.tgz"},"options":{"compress":true},"status":301}}

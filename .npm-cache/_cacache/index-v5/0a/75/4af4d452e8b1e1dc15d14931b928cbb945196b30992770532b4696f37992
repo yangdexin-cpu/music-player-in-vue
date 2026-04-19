@@ -1,0 +1,2 @@
+
+5cc93eaaac64a9c2cb9bf6a24281902ef4743c4f	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/ajv/download/ajv-6.9.2.tgz","integrity":null,"time":1776564127915,"size":"262","metadata":{"time":1776564127915,"url":"http://registry.npm.taobao.org/ajv/download/ajv-6.9.2.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/ajv/download/ajv-6.9.2.tgz"},"options":{"compress":true},"status":301}}

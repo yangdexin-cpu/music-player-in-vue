@@ -1,0 +1,2 @@
+
+babaf20660f463315745f9f3130487b3f2780c01	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/dashdash/download/dashdash-1.14.1.tgz","integrity":null,"time":1776564127767,"size":"262","metadata":{"time":1776564127766,"url":"http://registry.npm.taobao.org/dashdash/download/dashdash-1.14.1.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/dashdash/download/dashdash-1.14.1.tgz"},"options":{"compress":true},"status":301}}

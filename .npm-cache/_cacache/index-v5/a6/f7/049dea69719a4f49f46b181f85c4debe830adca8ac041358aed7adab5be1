@@ -1,0 +1,2 @@
+
+499a5a4f81fae37ec79287fe40cc956fc6560c75	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/sha.js/download/sha.js-2.4.11.tgz","integrity":null,"time":1776564127296,"size":"262","metadata":{"time":1776564127296,"url":"http://registry.npm.taobao.org/sha.js/download/sha.js-2.4.11.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/sha.js/download/sha.js-2.4.11.tgz"},"options":{"compress":true},"status":301}}

@@ -1,0 +1,2 @@
+
+34ce57908a011ebc390bcaa565cb608068ed54cf	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/onetime/download/onetime-2.0.1.tgz","integrity":null,"time":1776564127382,"size":"262","metadata":{"time":1776564127382,"url":"http://registry.npm.taobao.org/onetime/download/onetime-2.0.1.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/onetime/download/onetime-2.0.1.tgz"},"options":{"compress":true},"status":301}}

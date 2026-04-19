@@ -1,0 +1,2 @@
+
+921fd98fbcc305d36300f65be05db2ec7aa1627c	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/public-encrypt/download/public-encrypt-4.0.3.tgz","integrity":null,"time":1776564127335,"size":"262","metadata":{"time":1776564127335,"url":"http://registry.npm.taobao.org/public-encrypt/download/public-encrypt-4.0.3.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/public-encrypt/download/public-encrypt-4.0.3.tgz"},"options":{"compress":true},"status":301}}

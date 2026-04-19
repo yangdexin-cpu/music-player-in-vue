@@ -1,0 +1,2 @@
+
+31af74693d252cd1c827d671288f7d1ff89006ab	{"key":"make-fetch-happen:request-cache:https://registry.npm.taobao.org/import-local/download/import-local-2.0.0.tgz","integrity":null,"time":1776564128247,"size":"262","metadata":{"time":1776564128247,"url":"https://registry.npm.taobao.org/import-local/download/import-local-2.0.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/import-local/download/import-local-2.0.0.tgz"},"options":{"compress":true},"status":301}}

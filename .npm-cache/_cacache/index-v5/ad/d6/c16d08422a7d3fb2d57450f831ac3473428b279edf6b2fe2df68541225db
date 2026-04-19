@@ -1,0 +1,2 @@
+
+9c1ee3ff55893d233f58ef1dc0cbd5d937deb169	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/combined-stream/download/combined-stream-1.0.7.tgz","integrity":null,"time":1776564127790,"size":"262","metadata":{"time":1776564127790,"url":"http://registry.npm.taobao.org/combined-stream/download/combined-stream-1.0.7.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/combined-stream/download/combined-stream-1.0.7.tgz"},"options":{"compress":true},"status":301}}

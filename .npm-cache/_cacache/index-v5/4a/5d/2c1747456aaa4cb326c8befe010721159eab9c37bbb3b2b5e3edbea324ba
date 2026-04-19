@@ -1,0 +1,2 @@
+
+e1222a49fd1b3a0d7eb959d191f05027cd8dab54	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/rimraf/download/rimraf-2.6.3.tgz","integrity":null,"time":1776564127309,"size":"262","metadata":{"time":1776564127309,"url":"http://registry.npm.taobao.org/rimraf/download/rimraf-2.6.3.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/rimraf/download/rimraf-2.6.3.tgz"},"options":{"compress":true},"status":301}}

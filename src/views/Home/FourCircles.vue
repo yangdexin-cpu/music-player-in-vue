@@ -8,6 +8,14 @@
         <h5 class="title">私人FM</h5>
       </li>
       <li class="circle-item">
+        <router-link to="/artist">
+          <div class="circle-box">
+            <i class="iconfont icon-user"></i>
+          </div>
+          <h5 class="title">歌手</h5>
+        </router-link>
+      </li>
+      <li class="circle-item">
         <div class="circle-box">
           <i class="iconfont icon-rili"></i>
         </div>
@@ -18,6 +26,14 @@
           <i class="iconfont icon-jiarugedan"></i>
         </div>
         <h5 class="title">歌单</h5>
+      </li>
+      <li class="circle-item">
+        <router-link to="/audio-book">
+          <div class="circle-box">
+            <i class="iconfont icon-erji"></i>
+          </div>
+          <h5 class="title">听书</h5>
+        </router-link>
       </li>
       <li class="circle-item">
         <router-link to="/leader-board">

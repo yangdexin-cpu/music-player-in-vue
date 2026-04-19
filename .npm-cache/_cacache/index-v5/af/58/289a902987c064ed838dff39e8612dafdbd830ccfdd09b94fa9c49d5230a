@@ -1,0 +1,2 @@
+
+1b9beb4b98d2edc56dd9917df76175aa36ba65a7	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/assert/download/assert-1.4.1.tgz","integrity":null,"time":1776564127887,"size":"262","metadata":{"time":1776564127887,"url":"http://registry.npm.taobao.org/assert/download/assert-1.4.1.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/assert/download/assert-1.4.1.tgz"},"options":{"compress":true},"status":301}}

@@ -1,0 +1,2 @@
+
+1311112b2fd64152a95861c54eddea2557920b5b	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/psl/download/psl-1.1.31.tgz","integrity":null,"time":1776564127335,"size":"262","metadata":{"time":1776564127335,"url":"http://registry.npm.taobao.org/psl/download/psl-1.1.31.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/psl/download/psl-1.1.31.tgz"},"options":{"compress":true},"status":301}}

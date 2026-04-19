@@ -1,0 +1,2 @@
+
+dbf6a53d319794077d9d14c302bcec576435c335	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/image-size/download/image-size-0.5.5.tgz","integrity":null,"time":1776564127489,"size":"262","metadata":{"time":1776564127489,"url":"http://registry.npm.taobao.org/image-size/download/image-size-0.5.5.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/image-size/download/image-size-0.5.5.tgz"},"options":{"compress":true},"status":301}}

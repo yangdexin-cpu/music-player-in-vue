@@ -1,0 +1,2 @@
+
+b9bf2b73437abf2da68566a34cb807131f478a25	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/is-typedarray/download/is-typedarray-1.0.0.tgz","integrity":null,"time":1776564127461,"size":"262","metadata":{"time":1776564127461,"url":"http://registry.npm.taobao.org/is-typedarray/download/is-typedarray-1.0.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/is-typedarray/download/is-typedarray-1.0.0.tgz"},"options":{"compress":true},"status":301}}

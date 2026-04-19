@@ -1,0 +1,2 @@
+
+11c4c08464df3501d58fe61f2c3a54d10f5a454d	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/find-root/download/find-root-1.1.0.tgz","integrity":null,"time":1776564127679,"size":"262","metadata":{"time":1776564127679,"url":"http://registry.npm.taobao.org/find-root/download/find-root-1.1.0.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:04 GMT","location":"https://registry.npmmirror.com/find-root/download/find-root-1.1.0.tgz"},"options":{"compress":true},"status":301}}

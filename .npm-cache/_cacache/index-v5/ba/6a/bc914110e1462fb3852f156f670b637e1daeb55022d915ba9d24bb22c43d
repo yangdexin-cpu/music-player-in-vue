@@ -1,0 +1,2 @@
+
+3bb6712e7eae7708e95f8e0e73e7d28518277391	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/nice-try/download/nice-try-1.0.5.tgz","integrity":null,"time":1776564127390,"size":"262","metadata":{"time":1776564127390,"url":"http://registry.npm.taobao.org/nice-try/download/nice-try-1.0.5.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/html","date":"Sun, 19 Apr 2026 02:02:03 GMT","location":"https://registry.npmmirror.com/nice-try/download/nice-try-1.0.5.tgz"},"options":{"compress":true},"status":301}}
