@@ -4,7 +4,6 @@
     <Slideout
       menu="#menu"
       panel="#panel"
-      :toggleSelectors="['.toggle-button']"
       @on-open="open"
       @on-close="close"
       easing="linear"
@@ -14,7 +13,7 @@
         <side-bar-menu :children="this.$children"></side-bar-menu>
       </nav>
       <main id="panel" ref="panel">
-        <Nav v-if="shouldHaveNav"></Nav>
+        <Nav v-if="shouldHaveNav" @toggle-sidebar="toggleSidebar"></Nav>
         <!-- keep-alive的作用之一是：保存未登录状态下，用户的搜索历史。是通过缓存搜索组件和其子组件SearchList做到的 -->
         <!-- <keep-alive :include="['Search', 'SearchList']"> -->
         <!-- 下面这种写法可能比上面的更好，缓存了更多的组件，性能更优秀-->
@@ -58,6 +57,9 @@ export default {
       // e.stopPropagation();
       e.preventDefault(); // 阻止事件传播，以免触发主页元素的点击事件。   这里很神奇，stopPropagation不起作用，反而preventDefault起到了阻止传播的作用
       this.$refs.slideout.slideout.close();
+    },
+    toggleSidebar() {
+      this.$refs.slideout.slideout.toggle();
     },
   },
   created() {
