@@ -1,7 +1,7 @@
 <template>
   <div>
     <header class="mp-header">
-      <button class="toggle-button btn-hamburger">
+      <button class="toggle-button btn-hamburger" @click="handleToggle">
         <i class="iconfont icon-cebianlan"></i>
       </button>
       <router-link to="/home">推荐页</router-link>
@@ -19,6 +19,9 @@ export default {
     /*     toSearch() {
       this.$router.push('/search');
     }, */
+    handleToggle() {
+      this.$emit('toggle-sidebar');
+    },
   },
 };
 </script>
