@@ -111,11 +111,13 @@ export default {
     async logoutThenUpdateLoginStatus() {
       try {
         await logout();
+      } catch (error) {
+        console.log('后端退出登录API调用失败，使用本地退出', error);
+      } finally {
         localStorage.removeItem('uid');
         localStorage.removeItem('currentUser');
-        this.getThenSetLoginStatus();
-      } catch (error) {
-        console.log(error);
+        this.$store.commit('UPDATE_LOGIN_STATUS', false);
+        this.$router.replace('/home');
       }
     },
     toLoginPage() {
